@@ -84,9 +84,15 @@ I believe in experimenting, building, breaking things, learning and building the
 
 <br/>
 
-<!-- Add your technologies and tools here -->
+<img src="https://skillicons.dev/icons?i=anaconda,css,js,python,git,github,vscode,unity&theme=dark" alt="Technologies and tools"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode&theme=dark" alt="Technology stack"/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 
 </div>
 
