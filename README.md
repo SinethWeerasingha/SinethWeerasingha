@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="assets/sineth-braille-ascii-portrait.png" width="210" alt="Sineth's Braille ASCII portrait"/>
+<img src="assets/Contemplative ASCII Portrait.png" width="210" alt="Sineth's Braille ASCII portrait"/>
 
 <h1>SHADOWBORN</h1>
 
